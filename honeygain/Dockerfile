@@ -1,6 +1,5 @@
-FROM honeygain/honeygain
+FROM honeygain/honeygain:latest
 
 COPY ./startup.sh .
 
-ENTRYPOINT "./startup.sh"
-
+ENTRYPOINT exec "./startup.sh"
